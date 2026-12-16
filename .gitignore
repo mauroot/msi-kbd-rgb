@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Capturas USB (pueden incluir tráfico de otros dispositivos)
+captures/
+*.pcap
+*.pcapng

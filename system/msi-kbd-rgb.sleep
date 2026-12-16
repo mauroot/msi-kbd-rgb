@@ -1,0 +1,4 @@
+#!/bin/sh
+# Reaplica el último modo al volver de la suspensión.
+[ "$1" = post ] && /usr/bin/python3 -I /usr/local/bin/msi-kbd-rgb restore --retries 15 >/dev/null 2>&1 &
+exit 0

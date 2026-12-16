@@ -1,0 +1,3 @@
+# MSI Crosshair 17: Fn+F8 (scancode 0x8e) como tecla de iluminación del teclado.
+evdev:atkbd:dmi:bvn*:bvr*:bd*:svnMicro-Star*:pnCrosshair17*:*
+ KEYBOARD_KEY_8e=kbdillumtoggle
