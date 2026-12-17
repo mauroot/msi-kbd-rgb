@@ -1,5 +1,7 @@
 # msi-kbd-rgb
 
+**Español** | [English](README.en.md)
+
 Control de la retroiluminación RGB del teclado en notebooks MSI con el controlador
 MysticLight MS-1563 (USB `1462:1563`) desde Linux, sin MSI Center.
 
