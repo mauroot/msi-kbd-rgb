@@ -34,7 +34,7 @@ controlador por USB. Linux no tiene un driver para este controlador, así que
 Requisitos: Python 3 (sin dependencias externas), systemd y udev.
 
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/mauroot/msi-kbd-rgb.git
 cd msi-kbd-rgb
 sudo ./install.sh
 ```
